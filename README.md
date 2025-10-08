@@ -1,4 +1,4 @@
-☕ Bucker’s Café — Site Institucional
+☕   — Site Institucional
 Um site moderno, responsivo e elegante para cafeterias, desenvolvido com Bootstrap 5.
 Baseado no template gratuito Barista Cafe da Tooplate, totalmente traduzido e customizado para o Bucker’s Café. 
 
